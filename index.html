@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>World Countries Data</title>
+  <link rel="stylesheet" href="con.css"/>
+</head>
+<body>
+  <div class="header">
+    <h1>World Countries Data</h1>
+    <p id="count-total">Currently, we have 25 countries</p>
+    <p id="count-search"></p>  
+    <input type="text" id="search" placeholder="Search by country name, city or languages..."/>
+    <div class="buttons">
+        <button id="sort-name">Name <span id="name-icon"></span></button>
+        <button id="sort-capital">Capital <span id="capital-icon"></span></button>
+        <button id="sort-population">Population <span id="pop-icon"></span></button>        
+        <button id="graph-toggle">Show Graph</button>
+    </div>
+  </div>
+
+  <div id="country-cards" class="card-container"></div>
+  
+<div id="graph-section" class="graph-slide">
+  <h2 id="graph-title">Top 10 Most Populated Countries</h2>
+  <div id="graph" class="graph-container"></div>
+</div>
+  <script src="con.js"></script>
+</body>
+</html>
