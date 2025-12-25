@@ -1,0 +1,147 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f8ff;
+    color: #333;
+    padding: 10px;
+  }
+  
+  .header {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #ffae00;
+  }
+  
+  #search {
+    padding: 10px;
+    width: 60%;
+    max-width: 700px;
+    margin-top: 10px;
+    border-radius: 2em;
+    border: 1px solid #ccc;
+  }
+  #count-search {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.4s ease-in-out;
+    height: 0;
+    overflow: hidden;
+  }
+  
+  #count-search.show {
+    opacity: 1;
+    transform: translateY(0);
+    height: auto;
+    margin-top: 10px;
+  }
+  #count-total {
+    color:black;
+  }
+  
+  .buttons button {
+    margin: 10px 5px;
+    padding: 8px 12px;
+    border: none;
+    background: #ffae00;
+    color: white;
+    border-radius: 2em;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .buttons button:hover {
+    background: #0056b3;
+  }
+  
+  .card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  .card {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 200px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  .card h4 {
+    color: #ff9822; 
+    font-weight: bold;
+  }
+  
+  .card img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+  }
+  #graph-section {
+    max-width: 80%;      
+    margin: 30px auto;      
+    overflow: hidden;
+    transition: max-height 0.6s ease-in-out, padding 0.3s ease-in-out;
+    background: white;
+    padding: 0 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    max-height:0;
+  }
+  
+  #graph-section.show {
+    max-height: 1000px;
+    padding: 20px;
+  
+  }  
+  
+  .graph-container {
+    margin-top: 20px;
+    width:100%;
+  }
+  
+  .bar {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+    gap: 15px;
+  }
+  
+  .bar span.name {
+    width: 150px;
+    font-weight: bold;
+    flex-shrink: 0;
+    text-align: right;
+  }
+  
+  .bar-inner-wrapper {
+    flex: 1;
+    background-color: #eee;
+    border-radius: 999px;
+    overflow: hidden;
+    position: relative;
+    height: 26px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .bar-inner {
+    background: linear-gradient(to right, #ffae00, #ffc800);
+    height: 100%;
+    border-radius: 999px 0 0 999px;
+    transition: width 0.4s ease-in-out;
+  }
+  
+  .bar-value {
+    margin-left: 10px;
+    font-weight: bold;
+    min-width: 120px;
+    text-align: left;
+    color: #333;
+  }
+  
+  #graph-title{
+    text-align: center;
+  }
+  
